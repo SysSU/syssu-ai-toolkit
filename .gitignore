@@ -1,0 +1,39 @@
+
+
+# Testing artifacts
+test-results/
+playwright-report/
+test-reports/
+.playwright-mcp/
+*.png
+*.jpg
+*.jpeg
+*.mp4
+*.webm
+trace.zip
+*.trace
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# IDE and Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Claude Code local settings
+.claude/
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tmp/
+temp/
+*.tmp
